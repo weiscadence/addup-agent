@@ -1,3 +1,5 @@
+> **Moved to https://github.com/weiscadence/honest-evals/tree/main/studies/addup-agent**. This repository is archived and read-only.
+
 # AddUp — the agent that can explain why
 
 **Open Agent Hackathon 2026, Track 02: "The Agent That Can Explain Why"**
